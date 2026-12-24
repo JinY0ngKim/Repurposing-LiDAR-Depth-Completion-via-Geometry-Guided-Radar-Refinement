@@ -21,7 +21,7 @@
 <a href="https://github.com/kaist-avelab/K-Radar"><img src="https://img.shields.io/badge/4D_radar-K--Radar-0B7A3E?style=flat-square" alt="K-Radar, 4D radar"></a>
 </p>
 
-<a href="https://jiny0ngkim.github.io/Repurposing-LiDAR-Depth-Completion-via-Geometry-Guided-Radar-Refinement/"><img src="docs/static/img/method.webp" width="720" alt="Radar returns move to the pixels where monocular depth matches their range, and returns that fit nothing are marked"></a>
+<a href="https://jiny0ngkim.github.io/Repurposing-LiDAR-Depth-Completion-via-Geometry-Guided-Radar-Refinement/"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/static/img/method_dark.webp"><img src="docs/static/img/method.webp" width="720" alt="Radar returns move to the pixels where monocular depth matches their range, and returns that fit nothing are marked"></picture></a>
 
 </div>
 
