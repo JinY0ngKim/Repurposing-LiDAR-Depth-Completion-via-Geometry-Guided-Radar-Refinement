@@ -23,8 +23,6 @@
 
 <a href="https://jiny0ngkim.github.io/Repurposing-LiDAR-Depth-Completion-via-Geometry-Guided-Radar-Refinement/"><img src="docs/static/img/method.gif" width="720" alt="Radar returns move to the pixels where monocular depth matches their range, and returns that fit nothing are marked"></a>
 
-<sub>▶️ Click to watch the full demo on the project page</sub>
-
 </div>
 
 ## 📡 Overview
