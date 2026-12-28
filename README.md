@@ -65,15 +65,21 @@ All errors are in millimetres at a maximum range of 80 m. Lower is better.
 
 **🏆 Comparison with radar-specific methods (supervised)**
 
-| Method | nuScenes<br>MAE | nuScenes<br>RMSE | K-Radar<br>MAE | K-Radar<br>RMSE |
-|:---|:---:|:---:|:---:|:---:|
-| RadarNet | 2179.3 | 4898.7 | 3933.4 | 7946.1 |
-| Sparse-Beats-Dense | 1927.0 | 4609.6 | 4007.9 | 7308.8 |
-| RadarCam-Depth | 1689.7 | 3948.0 | 3724.4 | 7226.0 |
-| GET-UP | 1632.0 | 3932.0 | 3739.0 | 7274.1 |
-| TacoDepth | 1492.4 | 3324.8 | – | – |
-| POLAR | 1407.8 | 3193.5 | – | – |
-| **Ours** | **540.2** | **1988.4** | **3176.9** | **6554.3** |
+<table>
+<thead>
+<tr><th rowspan="2" align="left">Method</th><th colspan="2" align="center">nuScenes</th><th colspan="2" align="center">K-Radar</th></tr>
+<tr><th align="center">MAE</th><th align="center">RMSE</th><th align="center">MAE</th><th align="center">RMSE</th></tr>
+</thead>
+<tbody>
+<tr><td align="left">RadarNet</td><td align="center">2179.3</td><td align="center">4898.7</td><td align="center">3933.4</td><td align="center">7946.1</td></tr>
+<tr><td align="left">Sparse-Beats-Dense</td><td align="center">1927.0</td><td align="center">4609.6</td><td align="center">4007.9</td><td align="center">7308.8</td></tr>
+<tr><td align="left">RadarCam-Depth</td><td align="center">1689.7</td><td align="center">3948.0</td><td align="center">3724.4</td><td align="center">7226.0</td></tr>
+<tr><td align="left">GET-UP</td><td align="center">1632.0</td><td align="center">3932.0</td><td align="center">3739.0</td><td align="center">7274.1</td></tr>
+<tr><td align="left">TacoDepth</td><td align="center">1492.4</td><td align="center">3324.8</td><td align="center">–</td><td align="center">–</td></tr>
+<tr><td align="left">POLAR</td><td align="center">1407.8</td><td align="center">3193.5</td><td align="center">–</td><td align="center">–</td></tr>
+<tr><td align="left"><b>Ours</b></td><td align="center"><b>540.2</b></td><td align="center"><b>1988.4</b></td><td align="center"><b>3176.9</b></td><td align="center"><b>6554.3</b></td></tr>
+</tbody>
+</table>
 
 More results and an interactive comparison are on the [project page](https://jiny0ngkim.github.io/Repurposing-LiDAR-Depth-Completion-via-Geometry-Guided-Radar-Refinement/).
 
